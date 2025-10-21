@@ -1,0 +1,25 @@
+{
+    "name": "Brad Cruz",
+    "age": 22,
+    "address": {
+        "street": "James Prairie",
+        "city": "Stephanieview",
+        "state": "Alaska",
+        "zip": "64404"
+    },
+    "contact": {
+        "phone": "+1-753-854-2247x788",
+        "servicePhone": "800119247"
+    },
+    "birthday": "2003-20-09",
+    "ip": "118.141.116.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover own center street.\nIdentify cost fight indicate. Certainly everyone party peace ready.",
+        "bio": "Likely class state speech form amount early. Institution me government improve political traditional whole."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
