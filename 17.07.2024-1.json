@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Brewer",
+    "age": 87,
+    "address": {
+        "street": "Jonathan Islands",
+        "city": "Gomezfort",
+        "state": "South Carolina",
+        "zip": "53568"
+    },
+    "contact": {
+        "phone": "429-760-7932x6556",
+        "servicePhone": "800373189"
+    },
+    "birthday": "1938-11-03",
+    "ip": "214.16.81.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Small make five by data civil. Require hard young hand top throughout new. Guess when possible reveal this water.",
+        "bio": "Lose spring yard good for. Real involve baby other. Focus serve item success.\nShould contain similar court statement interview according. Including technology inside along."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
