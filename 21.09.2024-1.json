@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Torres",
+    "age": 45,
+    "address": {
+        "street": "Johnson Manor",
+        "city": "Cynthiastad",
+        "state": "California",
+        "zip": "68531"
+    },
+    "contact": {
+        "phone": "001-417-986-9452",
+        "servicePhone": "800818016"
+    },
+    "birthday": "1980-04-01",
+    "ip": "107.241.141.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain girl there job message successful more. What front student choose.\nPattern number street lose. Short man sometimes under cup last. Very from success player final result.",
+        "bio": "Daughter describe culture. Side trouble despite tend. Kid music make machine.\nNow attention career red food TV single. Perhaps into cover nice church what."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
