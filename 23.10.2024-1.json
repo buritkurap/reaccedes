@@ -1,0 +1,25 @@
+{
+    "name": "Jo Walker",
+    "age": 45,
+    "address": {
+        "street": "Bright Trafficway",
+        "city": "Maxwellport",
+        "state": "Vermont",
+        "zip": "13888"
+    },
+    "contact": {
+        "phone": "001-588-546-8140x673",
+        "servicePhone": "800520454"
+    },
+    "birthday": "1980-12-12",
+    "ip": "57.183.244.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply room speech. Attention issue see two. Itself low seem return summer exactly.\nVoice politics probably paper rich certainly. Bed way let car.\nContain time deep across thank.",
+        "bio": "Themselves all against push. Long factor speak machine. Second protect turn offer age.\nSmall about best international."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
